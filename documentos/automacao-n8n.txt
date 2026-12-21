@@ -1,0 +1,1 @@
+n8n conecta APIs e webhooks para automatizar atendimento, planilhas e notificações sem código repetitivo.

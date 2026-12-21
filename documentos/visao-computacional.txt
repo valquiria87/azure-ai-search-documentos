@@ -1,0 +1,1 @@
+Azure AI Vision reconhece texto em documentos, detecta rostos e descreve elementos de imagens.

@@ -1,0 +1,1 @@
+RAG com Azure AI Search indexa documentos e recupera trechos relevantes para o agente responder com fontes.
