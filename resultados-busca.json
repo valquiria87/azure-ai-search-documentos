@@ -1,0 +1,54 @@
+[
+  {
+    "consulta": "como qualificar leads no WhatsApp?",
+    "resultados": [
+      {
+        "documento": "sdr-ia.txt",
+        "pontuacao": 3
+      }
+    ]
+  },
+  {
+    "consulta": "indexar documentos para RAG",
+    "resultados": [
+      {
+        "documento": "azure-rag.txt",
+        "pontuacao": 3
+      },
+      {
+        "documento": "visao-computacional.txt",
+        "pontuacao": 1
+      },
+      {
+        "documento": "sdr-ia.txt",
+        "pontuacao": 1
+      }
+    ]
+  },
+  {
+    "consulta": "dividendos de fundos imobiliários",
+    "resultados": [
+      {
+        "documento": "excel-fiis.txt",
+        "pontuacao": 4
+      },
+      {
+        "documento": "sdr-ia.txt",
+        "pontuacao": 1
+      },
+      {
+        "documento": "visao-computacional.txt",
+        "pontuacao": 1
+      }
+    ]
+  },
+  {
+    "consulta": "reconhecer texto em documento",
+    "resultados": [
+      {
+        "documento": "visao-computacional.txt",
+        "pontuacao": 2
+      }
+    ]
+  }
+]

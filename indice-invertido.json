@@ -1,0 +1,202 @@
+{
+  "ia": [
+    "sdr-ia.txt"
+  ],
+  "e": [
+    "sdr-ia.txt",
+    "automacao-n8n.txt",
+    "azure-rag.txt",
+    "excel-fiis.txt",
+    "visao-computacional.txt"
+  ],
+  "whatsapp": [
+    "sdr-ia.txt"
+  ],
+  "sdr": [
+    "sdr-ia.txt"
+  ],
+  "qualifica": [
+    "sdr-ia.txt"
+  ],
+  "agenda": [
+    "sdr-ia.txt"
+  ],
+  "no": [
+    "sdr-ia.txt"
+  ],
+  "o": [
+    "sdr-ia.txt",
+    "azure-rag.txt"
+  ],
+  "inteligente": [
+    "sdr-ia.txt"
+  ],
+  "para": [
+    "sdr-ia.txt",
+    "automacao-n8n.txt",
+    "azure-rag.txt"
+  ],
+  "de": [
+    "sdr-ia.txt",
+    "excel-fiis.txt",
+    "visao-computacional.txt"
+  ],
+  "up": [
+    "sdr-ia.txt"
+  ],
+  "follow": [
+    "sdr-ia.txt"
+  ],
+  "leads": [
+    "sdr-ia.txt"
+  ],
+  "faz": [
+    "sdr-ia.txt"
+  ],
+  "vendas": [
+    "sdr-ia.txt"
+  ],
+  "reuniões": [
+    "sdr-ia.txt"
+  ],
+  "com": [
+    "sdr-ia.txt",
+    "azure-rag.txt",
+    "excel-fiis.txt"
+  ],
+  "time": [
+    "sdr-ia.txt"
+  ],
+  "conecta": [
+    "automacao-n8n.txt"
+  ],
+  "repetitivo": [
+    "automacao-n8n.txt"
+  ],
+  "sem": [
+    "automacao-n8n.txt"
+  ],
+  "webhooks": [
+    "automacao-n8n.txt"
+  ],
+  "atendimento": [
+    "automacao-n8n.txt"
+  ],
+  "apis": [
+    "automacao-n8n.txt"
+  ],
+  "n8n": [
+    "automacao-n8n.txt"
+  ],
+  "notificações": [
+    "automacao-n8n.txt"
+  ],
+  "código": [
+    "automacao-n8n.txt"
+  ],
+  "planilhas": [
+    "automacao-n8n.txt"
+  ],
+  "automatizar": [
+    "automacao-n8n.txt"
+  ],
+  "responder": [
+    "azure-rag.txt"
+  ],
+  "fontes": [
+    "azure-rag.txt"
+  ],
+  "agente": [
+    "azure-rag.txt"
+  ],
+  "ai": [
+    "azure-rag.txt",
+    "visao-computacional.txt"
+  ],
+  "trechos": [
+    "azure-rag.txt"
+  ],
+  "rag": [
+    "azure-rag.txt"
+  ],
+  "azure": [
+    "azure-rag.txt",
+    "visao-computacional.txt"
+  ],
+  "relevantes": [
+    "azure-rag.txt"
+  ],
+  "search": [
+    "azure-rag.txt"
+  ],
+  "recupera": [
+    "azure-rag.txt"
+  ],
+  "documentos": [
+    "azure-rag.txt",
+    "visao-computacional.txt"
+  ],
+  "indexa": [
+    "azure-rag.txt"
+  ],
+  "fundos": [
+    "excel-fiis.txt"
+  ],
+  "por": [
+    "excel-fiis.txt"
+  ],
+  "perfil": [
+    "excel-fiis.txt"
+  ],
+  "vf": [
+    "excel-fiis.txt"
+  ],
+  "dividendos": [
+    "excel-fiis.txt"
+  ],
+  "cenários": [
+    "excel-fiis.txt"
+  ],
+  "patrimônio": [
+    "excel-fiis.txt"
+  ],
+  "divisão": [
+    "excel-fiis.txt"
+  ],
+  "projeta": [
+    "excel-fiis.txt"
+  ],
+  "imobiliários": [
+    "excel-fiis.txt"
+  ],
+  "planilha": [
+    "excel-fiis.txt"
+  ],
+  "descreve": [
+    "visao-computacional.txt"
+  ],
+  "texto": [
+    "visao-computacional.txt"
+  ],
+  "reconhece": [
+    "visao-computacional.txt"
+  ],
+  "em": [
+    "visao-computacional.txt"
+  ],
+  "detecta": [
+    "visao-computacional.txt"
+  ],
+  "vision": [
+    "visao-computacional.txt"
+  ],
+  "rostos": [
+    "visao-computacional.txt"
+  ],
+  "elementos": [
+    "visao-computacional.txt"
+  ],
+  "imagens": [
+    "visao-computacional.txt"
+  ]
+}

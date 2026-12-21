@@ -1,0 +1,16 @@
+{
+  "name": "documentos-valquiria",
+  "fields": [
+    {"name": "id", "type": "Edm.String", "key": true, "searchable": false},
+    {"name": "titulo", "type": "Edm.String", "searchable": true, "filterable": false},
+    {"name": "conteudo", "type": "Edm.String", "searchable": true},
+    {"name": "categoria", "type": "Edm.String", "searchable": true, "filterable": true, "facetable": true},
+    {"name": "vetor", "type": "Collection(Edm.Single)", "searchable": true, "dimensions": 1536, "vectorSearchProfile": "perfil-vetorial"}
+  ],
+  "vectorSearch": {
+    "algorithms": [{"name": "hnsw", "kind": "hnsw"}],
+    "profiles": [{"name": "perfil-vetorial", "algorithm": "hnsw"}]
+  },
+  "semantic": {"configurations": [{"name": "semantica", "prioritizedFields": {"titleField": {"fieldName": "titulo"}, "prioritizedContentFields": [{"fieldName": "conteudo"}]}}]},
+  "observacao": "Esquema de índice do Azure AI Search para o laboratório DIO: busca textual, filtros/facetas, busca vetorial e ranking semântico."
+}
